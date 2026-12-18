@@ -1,0 +1,18 @@
+.ria-face,#ria .orb.ria-face,#launcher.ria-face{
+ display:inline-block;flex:none;width:36px;height:36px;border-radius:50%;
+ background:#a54119 url('ria.webp') 0 0/200% 200% no-repeat;
+ box-shadow:0 0 0 1px #ffd59dba,0 3px 12px #240c0870;
+ animation:ria-blink 5.2s steps(1,end) infinite
+}
+#launcher.ria-face{width:62px;height:62px}
+#launcher.ria-face:before,#launcher.ria-face:after{display:none}
+#ria .orb.ria-face{width:84px;height:84px}
+.guide .ria-face{width:62px;height:62px}
+#award .ria-face{width:46px;height:46px}
+.control [data-talk="0"]{gap:10px}
+body[data-ria="2"] .ria-face,body[data-ria="2"] #ria .orb.ria-face,body[data-ria="2"] #launcher.ria-face{--mouth:0 100%;background-position:var(--mouth)}
+body[data-ria="3"] .ria-face,body[data-ria="3"] #ria .orb.ria-face,body[data-ria="3"] #launcher.ria-face{--mouth:100% 100%;background-position:var(--mouth)}
+@keyframes ria-blink{0%,53%,100%{background-position:var(--mouth,0 0)}50%{background-position:100% 0}}
+@media(max-width:600px){#ria .orb.ria-face{width:64px;height:64px}.guide .ria-face,#launcher.ria-face{width:50px;height:50px}.control .ria-face{width:28px;height:28px}}
+@media(prefers-reduced-motion:reduce){.ria-face,#ria .orb.ria-face,#launcher.ria-face{animation:none}}
+body[data-view=gallery] #launcher.ria-face{display:none}
